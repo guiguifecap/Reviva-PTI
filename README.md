@@ -167,12 +167,6 @@ A **RevivaVR** (ReViva Health & Tech) foi fundada por cinco estudantes de Progra
 
 ---
 
-## Licença
-
-[Defina a licença do projeto, por exemplo MIT, ou "Todos os direitos reservados".]
-
----
-
 ### Referências
 
 - Reis et al. (2025). Anais do Congresso Brasileiro e Internacional da ABRAFITO, UFTM.
